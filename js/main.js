@@ -3,7 +3,7 @@ const CONFIG = {
   nombre: "Entremasas Grill Urbano",
   telefono: "+56322548572",          // formato internacional, sin espacios (por confirmar con el local)
   telefonoVisible: "+56 32 254 8572",
-  whatsapp: "",                      // completar con código país y número, solo dígitos. Ej: "56912345678"
+  whatsapp: "56950918184",           // número publicado en Instagram para pedidos al por mayor. Confirmar si también recibe reservas; si no, dejar "" y se reserva por teléfono.
   mensajeReserva: "Hola! Quiero reservar una mesa en Entremasas Reñaca. Somos __ personas, el día __ a las __ hrs.",
   links: {
     instagram: "https://www.instagram.com/entremasas_grill_urbano/",

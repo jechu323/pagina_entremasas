@@ -61,7 +61,8 @@ Todas las rutas son relativas, así que no requiere configuración adicional.
 ## Pendiente de confirmar con el restaurant
 
 - [ ] Número de WhatsApp para reservas.
-- [ ] Horario de cierre (hoy solo se indica "abierto todos los días desde las 12:00").
+- [ ] Horario: se usa el **horario de verano** publicado en Instagram (Lun–Sáb 12:00–23:30, Dom 12:00–22:30). Actualizar en invierno.
+- [ ] WhatsApp +56 9 5091 8184: en Instagram aparece para pedidos al por mayor. Confirmar si también sirve para reservas.
 - [ ] Teléfono +56 32 254 8572 (figura como "por confirmar").
 - [ ] Fotos reales del local, la comida y la terraza.
 - [ ] Detalles del concurso "Gana una tabla y 2 tragos" (bases, fechas, cómo participar).
