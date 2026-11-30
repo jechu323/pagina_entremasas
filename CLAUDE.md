@@ -28,8 +28,8 @@ Todas las fotos del sitio (hero, favoritos, Nosotros y Ambiente) son reales, tom
 Se descartaron a propósito dos fotos del lote de Instagram por mostrar personas (una mano sosteniendo una empanada con un rostro de fondo, y otra mano sosteniendo una empanada mordida): no se usaron en ninguna parte del sitio, tal como pidió María Jesús ("sin personas"). También se recortó el texto promocional ("Tabla Mar y Tierra...") de la foto usada en el collage de Nosotros.
 
 ## Portada (hero)
-- Escritorio y pantallas horizontales: `entremasas-amb-parrilla.jpg` (horizontal, 1080 px), vía `<picture>`.
-- Celular vertical: `entremasas-hero.jpg` (vertical, 720×1280). Esa misma foto se usa en la tarjeta "Parrilla" de Ambiente.
+- La portada usa `terraza.jpg` (salón y terraza, 1088×940) en todas las pantallas. María Jesús no quiso platos de comida en la portada.
+- Por eso el collage de Nosotros usa `entremasas-hero.jpg` (lomo, vertical) en el recuadro grande, y la tarjeta "Parrilla" de Ambiente usa `entremasas-amb-parrilla.jpg`.
 - No usar una foto vertical como portada de escritorio: se estira al doble y se ve pixelada.
 
 ## Pendiente
