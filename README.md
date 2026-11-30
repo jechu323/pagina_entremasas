@@ -65,6 +65,5 @@ Todas las rutas son relativas, así que no requiere configuración adicional.
 - [ ] WhatsApp +56 9 5091 8184: en Instagram aparece para pedidos al por mayor. Confirmar si también sirve para reservas.
 - [ ] Teléfono +56 32 254 8572 (figura como "por confirmar").
 - [x] Fotos reales del local, la comida y la terraza (ya incorporadas, vienen del Instagram @entremasas_grill_urbano).
-- [ ] Qué es y cuándo parte "Entremasas Store".
 - [ ] Dominio propio (por ejemplo `entremasas.cl`).
 - [ ] Vigencia de los precios y de los links de Uber Eats, PedidosYa y Rappi.
