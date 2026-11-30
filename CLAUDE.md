@@ -33,5 +33,6 @@ Se descartaron a propósito dos fotos del lote de Instagram por mostrar personas
 - No usar una foto vertical como portada de escritorio: se estira al doble y se ve pixelada.
 
 ## Pendiente
-1. Confirmar con el local: si el WhatsApp +56 9 5091 8184 recibe reservas, el teléfono fijo, el horario de invierno, las bases del concurso y "Entremasas Store".
+1. Confirmar con el local: si el WhatsApp +56 9 5091 8184 recibe reservas, el teléfono fijo, el horario de invierno y "Entremasas Store".
+3. No hay ningún concurso: se eliminó la promo "Gana una tabla y 2 tragos" porque no existe en la página real del local. No volver a agregarla.
 2. Si el local prefiere otras fotos o quiere ajustar qué plato va en cada favorito, reemplazar el archivo en `assets/img/` (mismo nombre o actualizando la ruta en `index.html`) y su versión `-640.jpg`.
