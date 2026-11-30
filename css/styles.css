@@ -64,8 +64,9 @@ ul{list-style:none;margin:0;padding:0}
 /* hero */
 .hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;isolation:isolate}
 .hero-media{position:absolute;inset:0;z-index:-2;background:var(--surface-2)}
+.hero-media picture{display:block;width:100%;height:100%}
 .hero-media img{width:100%;height:100%;object-fit:cover;animation:kenburns 28s ease-in-out infinite alternate;transform-origin:62% 55%}
-@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.14) translate(-1.2%,-1%)}}
+@keyframes kenburns{from{transform:scale(1)}to{transform:scale(1.06) translate(-.6%,-.5%)}}
 .hero-shade{position:absolute;inset:0;z-index:-1;background:
   radial-gradient(60% 50% at 78% 70%,rgba(198,162,107,.22),transparent 70%),
   linear-gradient(180deg,rgba(14,13,12,.72) 0%,rgba(14,13,12,.35) 35%,rgba(14,13,12,.82) 78%,var(--bg) 100%),
@@ -292,6 +293,7 @@ ul{list-style:none;margin:0;padding:0}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .marquee-track{animation:none}
-  .hero-media img{animation:none}
+  .hero-media picture{display:block;width:100%;height:100%}
+.hero-media img{animation:none}
   .js .reveal{opacity:1;transform:none}
 }

@@ -27,6 +27,11 @@ Todas las fotos del sitio (hero, favoritos, Nosotros y Ambiente) son reales, tom
 
 Se descartaron a propósito dos fotos del lote de Instagram por mostrar personas (una mano sosteniendo una empanada con un rostro de fondo, y otra mano sosteniendo una empanada mordida): no se usaron en ninguna parte del sitio, tal como pidió María Jesús ("sin personas"). También se recortó el texto promocional ("Tabla Mar y Tierra...") de la foto usada en el collage de Nosotros.
 
+## Portada (hero)
+- Escritorio y pantallas horizontales: `entremasas-amb-parrilla.jpg` (horizontal, 1080 px), vía `<picture>`.
+- Celular vertical: `entremasas-hero.jpg` (vertical, 720×1280). Esa misma foto se usa en la tarjeta "Parrilla" de Ambiente.
+- No usar una foto vertical como portada de escritorio: se estira al doble y se ve pixelada.
+
 ## Pendiente
 1. Confirmar con el local: si el WhatsApp +56 9 5091 8184 recibe reservas, el teléfono fijo, el horario de invierno, las bases del concurso y "Entremasas Store".
 2. Si el local prefiere otras fotos o quiere ajustar qué plato va en cada favorito, reemplazar el archivo en `assets/img/` (mismo nombre o actualizando la ruta en `index.html`) y su versión `-640.jpg`.
