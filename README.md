@@ -27,14 +27,14 @@ Edita solo `js/menu-data.js`. Estructura: categoría → grupos → ítems `{ n,
 
 Los precios de la sección "Favoritos de la casa" están escritos en `index.html`; si cambian en la carta, actualízalos también ahí.
 
-## Cómo cambiar las fotos por las reales
+## Fotos
 
-Las fotos actuales son referenciales de Unsplash. Dos opciones:
+Todas las fotos ya son reales, tomadas del Instagram [@entremasas_grill_urbano](https://www.instagram.com/entremasas_grill_urbano/) y guardadas en `assets/img/` (cada una con su versión `-640.jpg` para celular). Para cambiar alguna:
 
-1. Reemplazar las URLs `https://images.unsplash.com/...` en `index.html` por otras.
-2. Guardar las fotos en `assets/img/` y usar rutas como `assets/img/hero.jpg`. Conviene exportarlas en 600, 1000 y 1600 px de ancho y mantener el atributo `srcset`. Al usar fotos propias, quita la línea "Fotos referenciales: Unsplash" del pie.
+1. Reemplaza el archivo en `assets/img/` (ideal: ~1200 px de ancho para la versión grande y 640 px para la chica, formato JPG).
+2. Si usas un nombre de archivo distinto, actualiza la ruta `src`/`srcset` correspondiente en `index.html`.
 
-Para la imagen que se ve al compartir el link (WhatsApp, redes), cambia también `og:image` y `twitter:image` en el `<head>`.
+Para la imagen que se ve al compartir el link (WhatsApp, redes), cambia también `og:image`, `twitter:image` y el campo `"image"` del JSON-LD en el `<head>` (hoy apuntan a la foto del hero).
 
 ## Cómo completar el WhatsApp
 
@@ -64,7 +64,7 @@ Todas las rutas son relativas, así que no requiere configuración adicional.
 - [ ] Horario: se usa el **horario de verano** publicado en Instagram (Lun–Sáb 12:00–23:30, Dom 12:00–22:30). Actualizar en invierno.
 - [ ] WhatsApp +56 9 5091 8184: en Instagram aparece para pedidos al por mayor. Confirmar si también sirve para reservas.
 - [ ] Teléfono +56 32 254 8572 (figura como "por confirmar").
-- [ ] Fotos reales del local, la comida y la terraza.
+- [x] Fotos reales del local, la comida y la terraza (ya incorporadas, vienen del Instagram @entremasas_grill_urbano).
 - [ ] Detalles del concurso "Gana una tabla y 2 tragos" (bases, fechas, cómo participar).
 - [ ] Qué es y cuándo parte "Entremasas Store".
 - [ ] Dominio propio (por ejemplo `entremasas.cl`).

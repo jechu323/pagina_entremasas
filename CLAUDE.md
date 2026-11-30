@@ -16,7 +16,17 @@ Propuesta de sitio web para el restaurant Entremasas (Av. Central 75, Reñaca, V
 - Las fotos deben pasar por `assets/img/` optimizadas: JPG de ~1200 px para escritorio y ~640 px para móvil, con `srcset`.
 - Debe funcionar abriendo `index.html` directo y en GitHub Pages (solo rutas relativas).
 
+## Fotos
+Todas las fotos del sitio (hero, favoritos, Nosotros y Ambiente) son reales, tomadas del Instagram @entremasas_grill_urbano. No quedan fotos de stock. Cada favorito fue verificado visualmente contra `js/menu-data.js` para usar su nombre y precio reales (no se inventó ningún dato):
+- Empanadas → `entremasas-fav-empanadas.jpg` (camarón y queso), desde $3.900
+- Lomo vetado con papas chauchas → `entremasas-fav-lomo-vetado.jpg`, $17.900
+- Risotto de filete → `entremasas-fav-risotto-filete.jpg`, $16.100
+- Mango o maracuyá sour → `entremasas-fav-sour.jpg`, $6.400
+- Ensalada de salmón ahumado → `entremasas-fav-ensalada-salmon.jpg`, $12.800
+- Ostión y camarones tres quesos → `entremasas-fav-ostion-camarones.jpg`, $4.800
+
+Se descartaron a propósito dos fotos del lote de Instagram por mostrar personas (una mano sosteniendo una empanada con un rostro de fondo, y otra mano sosteniendo una empanada mordida): no se usaron en ninguna parte del sitio, tal como pidió María Jesús ("sin personas"). También se recortó el texto promocional ("Tabla Mar y Tierra...") de la foto usada en el collage de Nosotros.
+
 ## Pendiente
-1. Reemplazar las fotos de Unsplash por las reales de Instagram. La terraza ya está. Faltan el hero, los 6 favoritos, el collage de Nosotros (barra y empanadas) y la galería Ambiente.
-2. Que los favoritos calcen con las fotos reales: empanadas fritas de camarón, machas a la parmesana, lomo vetado con papas chauchas, filete sobre pastelera de choclo, frutilla sour, tarta de nuez.
-3. Confirmar con el local: si el WhatsApp +56 9 5091 8184 recibe reservas, el teléfono fijo, el horario de invierno, las bases del concurso y "Entremasas Store".
+1. Confirmar con el local: si el WhatsApp +56 9 5091 8184 recibe reservas, el teléfono fijo, el horario de invierno, las bases del concurso y "Entremasas Store".
+2. Si el local prefiere otras fotos o quiere ajustar qué plato va en cada favorito, reemplazar el archivo en `assets/img/` (mismo nombre o actualizando la ruta en `index.html`) y su versión `-640.jpg`.
